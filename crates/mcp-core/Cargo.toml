@@ -1,0 +1,23 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+publish = false
+name = "aetelier-mcp-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Typed clients over the live Aetelier platform (overseer, overdex, overwatch, overplex, clarion, payments, signals) for the MCP layer."
+
+[dependencies]
+anyhow.workspace = true
+aetelier-types.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+reqwest.workspace = true
+sha2 = "0.10"
+tracing.workspace = true
+tokio = { workspace = true }
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+
+[lints.rust]
+unsafe_code = "forbid"
